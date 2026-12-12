@@ -1,4 +1,4 @@
-FROM nginx:1.31.8 AS base
+FROM nginx:1.31.11 AS base
 
 FROM base AS testing
 
